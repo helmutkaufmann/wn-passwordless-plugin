@@ -2,20 +2,33 @@
     "name": "mercator/wn-passwordless-plugin",
     "type": "winter-plugin",
     "description": "Passwordless frontend login.",
-    "keywords": ["winter", "wintercms", "laravel", "user", "login", "passwordless" ,"no", "password", "user", "extension", "plugin", "php"],
+    "keywords": [
+        "winter",
+        "wintercms",
+        "laravel",
+        "user",
+        "login",
+        "passwordless",
+        "no",
+        "password",
+        "user",
+        "extension",
+        "plugin",
+        "php"
+    ],
     "license": "MIT",
     "authors": [
         {
             "name": "Helmut Kaufmann",
-            "role": "Author",
+            "email": "software@mercator.li",
+            "role": "Original Author of the Winter CMS plugin",
             "homepage": "https://mercator.li"
         },
-
-	{
+        {
             "name": "Nocio",
             "role": "Original Author of the October-CMS plugin",
-	    "homepage": "https://github.com/nocio"
-    	}
+            "homepage": "https://github.com/nocio"
+        }
     ],
     "minimum-stability": "dev",
     "require": {
